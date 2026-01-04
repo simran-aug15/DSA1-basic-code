@@ -15,7 +15,7 @@ struct node* Createnode(int data)
     return n;
 
 }
-int insert(struct node* root,int key)
+int insert(struct node* root,int key)z
 {
     struct node* prev=NULL;
     while(root!=NULL)

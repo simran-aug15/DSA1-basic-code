@@ -30,10 +30,6 @@ struct node* search(struct node*head,int value)
     pos++;
    }
   printf("Element %d  not found ",value);
-
-
-
-   
 }
 int main()
 {
